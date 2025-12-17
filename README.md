@@ -1,16 +1,23 @@
-# sistem_absensi_ikmm_new
+# Sistem Absensi IKMM
 
-A new Flutter project.
+Aplikasi mobile untuk pengelolaan absensi dan dashboard kegiatan IKMM menggunakan Flutter dan Firebase.
 
-## Getting Started
+## Deskripsi
+Aplikasi ini memudahkan petugas dan anggota IKMM dalam:
+- Login & Register pengguna
+- Mengelola data anggota dan kegiatan
+- Mencatat absensi kegiatan
+- Melihat rekap kehadiran anggota
 
-This project is a starting point for a Flutter application.
+Backend menggunakan **Firebase Auth** untuk autentikasi dan **Firestore** untuk penyimpanan data.
 
-A few resources to get you started if this is your first Flutter project:
+## Fitur Utama
+1. **Login / Register** - Autentikasi pengguna dengan Firebase.
+2. **Dashboard Admin & User** - Tampilan berbeda sesuai role.
+3. **Kelola Anggota & Kegiatan** - CRUD data anggota dan kegiatan.
+4. **Absensi & Rekap Kehadiran** - Absensi realtime & laporan kehadiran.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Install
+1. Clone repository
+   ```bash
+   git clone https://github.com/ifasetia/aplikasi-flutter-ikmm.git
