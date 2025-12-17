@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "873338438392",
+    "project_id": "sistem-absensi-ikmm",
+    "storage_bucket": "sistem-absensi-ikmm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873338438392:android:b046b9cf7fa1e0ef70710d",
+        "android_client_info": {
+          "package_name": "com.example.sistem_absensi_ikmm_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDp9_ejaUz8EN1bm59l9K50svhEq7wCK14"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873338438392:android:83a75f784f3ec84070710d",
+        "android_client_info": {
+          "package_name": "com.ikmm.absensi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDp9_ejaUz8EN1bm59l9K50svhEq7wCK14"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
